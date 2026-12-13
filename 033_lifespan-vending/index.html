@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>寿命の自動販売機 · LifeSketch 033</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a href="../">LIFESketch / 033</a><button id="reset">はじめから</button></header>
+<main>
+<h1>寿命の自動販売機</h1>
+<section class="machine" aria-label="自動販売機">
+<div id="products"></div>
+<div class="panel">
+<div id="mark" aria-hidden="true"></div>
+<div class="meter">投入金額<output id="balance"></output></div>
+<button id="refund">返却</button>
+</div>
+<div class="tray">購入した寿命 <output id="days"></output></div>
+<div class="base"></div>
+</section>
+<h2>お金を入れる（仮想）</h2>
+<div id="money"></div>
+<p id="status" role="status"></p>
+</main>
+<script src="../002_jomon-room/p5.min.js"></script>
+<script src="../shared/marpan-25d.js"></script>
+<script src="sketch.js"></script>
+</body>
+</html>

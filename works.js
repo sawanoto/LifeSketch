@@ -223,5 +223,12 @@ window.LIFE_SKETCH_WORKS = [
     url: "./024_time-balance/",
     description: "分銅を置く。均衡が変わる。時間は流れ続ける。",
     tags: ["Canvas 2D", "Interactive"]
+  },
+  {
+    number: 33,
+    title: "寿命の自動販売機",
+    url: "./033_lifespan-vending/",
+    description: "お金を入れて、日数を選ぶ。寿命は1日100円。",
+    tags: ["p5.js", "Interactive"]
   }
 ];
